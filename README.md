@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="V Rohith. Full-stack, Android and data projects. B.Tech CSE (AI & ML), Dayananda Sagar University.">
+  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+  <img src="header-light.svg" width="100%" alt="V Rohith. Full-stack, Android and data projects. B.Tech CSE (AI & ML), Dayananda Sagar University.">
 </picture>
 
 I'm a computer science student who builds software for everyday problems in India, such as leaked ID copies and polluted air. I work mainly in Java, Python and JavaScript, and I'm currently focused on data structures and algorithms in Java and on generative AI.
