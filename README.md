@@ -1,52 +1,45 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <img src="header-light.svg" width="100%" alt="V Rohith. Full-stack, Android and data projects. B.Tech CSE (AI & ML), Dayananda Sagar University.">
-</picture>
+<img src="hero.png" width="100%" alt="V Rohith. I build Android, web and data products. B.Tech CSE (AI & ML), Dayananda Sagar University.">
 
-I'm a computer science student who builds software for everyday problems in India, such as leaked ID copies and polluted air. I work mainly in Java, Python and JavaScript, and I'm currently focused on data structures and algorithms in Java and on generative AI.
+I'm a computer science student who builds software for everyday problems in India, from leaked ID copies to polluted air. Right now I'm focused on data structures and algorithms in Java, and on generative AI.
 
 **I'm open to internships and campus placements.**
 
-[LinkedIn](https://www.linkedin.com/in/v-rohith-90518535b) · [LeetCode](https://leetcode.com/u/Rocky_Rohith) · [Email](mailto:rohithrohith0507@gmail.com)
+<a href="https://www.linkedin.com/in/v-rohith-90518535b"><img src="linkedin.png" height="38" alt="LinkedIn"></a>&nbsp;
+<a href="https://leetcode.com/u/Rocky_Rohith"><img src="leetcode.png" height="38" alt="LeetCode"></a>&nbsp;
+<a href="mailto:rohithrohith0507@gmail.com"><img src="email.png" height="38" alt="Email me"></a>
 
 ## Projects
 
-### [KisneDiya](https://github.com/RockyRohith12/KisneDiya)
+<a href="https://github.com/RockyRohith12/KisneDiya"><img src="kisnediya.png" width="100%" alt="KisneDiya: find out who leaked your ID copy. Android app, fully offline."></a>
 
-An Android app that marks every ID copy you share, so a leaked copy can be traced to the person who received it. It detects sensitive fields on the phone, keeps an encrypted, tamper-evident log, and has no internet permission. Built with [Anushka](https://github.com/Anu5156) as Team Dynamic_Duo for the iQOO Builders Cup.
+KisneDiya marks every ID copy you share, so a leaked copy can be traced to the person who received it. It finds sensitive fields on the phone, keeps an encrypted, tamper-evident log, and has no internet permission. Built with [Anushka](https://github.com/Anu5156) as Team Dynamic_Duo for the iQOO Builders Cup.
 
-`Kotlin` `Jetpack Compose` `ML Kit` `CameraX` `Python`
+**Kotlin, Jetpack Compose, ML Kit, CameraX, Python** | [View code](https://github.com/RockyRohith12/KisneDiya)
 
-### [SaansSaathi](https://github.com/RockyRohith12/SaansSaathi) · [Live demo](https://saans-saathi-lemon.vercel.app/)
+<br>
 
-A location-aware air-quality app with hourly AQI forecasts, past readings, nearby hospitals and an AI assistant that answers using live conditions. Covered by 164 automated tests across the frontend and backend.
+<a href="https://saans-saathi-lemon.vercel.app/"><img src="saanssaathi.png" width="100%" alt="SaansSaathi: know what the air around you means for your day. Live web app with an AI assistant."></a>
 
-`React` `Node.js` `Express` `Groq` `Open-Meteo` `Vitest`
+SaansSaathi shows live air quality for your location, a 24-hour forecast, past readings and nearby hospitals. Its AI assistant answers using current conditions. The frontend and backend are covered by 164 automated tests.
 
-### [Mutual Fund Analytics](https://github.com/RockyRohith12/mutual-fund-analytics-platform)
+**React, Node.js, Express, Groq, Vitest** | [Open the app](https://saans-saathi-lemon.vercel.app/) | [View code](https://github.com/RockyRohith12/SaansSaathi)
 
-A data pipeline from my Bluestock Fintech internship. It cleans 10 mutual fund datasets, loads them into a SQLite star schema, fetches live NAVs, and explores the results in SQL and a notebook of charts.
+<br>
 
-`Python` `Pandas` `SQL` `SQLAlchemy` `Plotly`
+<a href="https://github.com/RockyRohith12/mutual-fund-analytics-platform"><img src="mutualfunds.png" width="100%" alt="Mutual Fund Analytics: from raw NAV files to answers in SQL. Internship project at Bluestock Fintech."></a>
 
-### [Smart Parking System](https://github.com/RockyRohith12/smart-parking-system-java)
+This pipeline cleans 10 mutual fund datasets, loads them into a SQLite star schema, and fetches live fund prices. I then explored the results with SQL and a notebook of charts.
 
-A desktop app that handles vehicle entry and exit, tickets, billing and revenue tracking. Built with [Anushka](https://github.com/Anu5156).
+**Python, Pandas, SQL, SQLAlchemy, Plotly** | [View code](https://github.com/RockyRohith12/mutual-fund-analytics-platform)
 
-`Java` `Swing` `JDBC` `MySQL`
+<br>
 
-## Skills
+<a href="https://github.com/RockyRohith12/smart-parking-system-java"><img src="smartparking.png" width="100%" alt="Smart Parking: every bay, ticket and bill in one desktop app. Java Swing and MySQL."></a>
 
-| | |
-| :-- | :-- |
-| **Languages** | Java, Python, JavaScript, C++, Kotlin, SQL |
-| **Web** | React, Node.js, Express, HTML, CSS |
-| **Data** | NumPy, Pandas, Matplotlib, Seaborn, Plotly |
-| **Databases** | MySQL, SQLite, MongoDB |
-| **Tools** | Git, GitHub, VS Code, IntelliJ IDEA, Postman |
+Smart Parking handles vehicle entry and exit, tickets, billing and daily revenue for cars, bikes and trucks. Built with [Anushka](https://github.com/Anu5156).
 
-## Now
+**Java, Swing, JDBC, MySQL** | [View code](https://github.com/RockyRohith12/smart-parking-system-java)
 
-- Practising [data structures and algorithms in Java](https://github.com/RockyRohith12/Placement_Preperation)
-- Working through [machine learning foundations](https://github.com/RockyRohith12/Machine-Learning-Foundations), with NumPy and Pandas done
-- Building [ThreatLens](https://github.com/RockyRohith12/Projects/tree/main/ThreatLens), a security log investigation platform (early development)
+## Toolkit
+
+<img src="toolkit.png" width="100%" alt="Languages: Java, Python, JavaScript, C++, Kotlin. Web: React, Node.js, Express, HTML, CSS. Android: Jetpack Compose, Android Studio, ML Kit, CameraX. Data: NumPy, Pandas, Plotly, Jupyter. Databases: MySQL, SQLite, MongoDB. Tools: Git, GitHub, IntelliJ IDEA, Postman.">
